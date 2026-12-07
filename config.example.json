@@ -1,0 +1,17 @@
+{
+  "proxy": {
+    "type": "socks5h",
+    "host": "127.0.0.1",
+    "port": 7890
+  },
+  "monitor_interval_sec": 10,
+  "kill_switch_on_drop": false,
+  "auto_start_monitor": false,
+  "monitor_local_network": true,
+  "alert_popup_on_change": false,
+  "auto_close_on_change": false,
+  "auto_close_exes": [],
+  "firefox_exe": "C:\\Program Files\\Mozilla Firefox\\firefox.exe",
+  "firefox_profile_dir": "./pure_firefox_profile",
+  "target_exes": []
+}
